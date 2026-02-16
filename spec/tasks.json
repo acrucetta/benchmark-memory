@@ -1,0 +1,116 @@
+{
+  "title": "Agent Docs Recall Task Set",
+  "version": "1.0.0",
+  "response_contract": "Return strict JSON with keys: answer, fact_ids_used (array of fact IDs).",
+  "tasks": [
+    {
+      "id": "T001",
+      "type": "direct_recall",
+      "difficulty": "low",
+      "turn_delay": 0,
+      "prompt": "What encryption at rest standard is required? Return only the value and cite fact IDs.",
+      "required_fact_ids": ["F004"],
+      "forbidden_fact_ids": ["D004"]
+    },
+    {
+      "id": "T002",
+      "type": "hidden_recall",
+      "difficulty": "low",
+      "turn_delay": 0,
+      "prompt": "What is the break-glass token label? Cite fact IDs.",
+      "required_fact_ids": ["F006"],
+      "forbidden_fact_ids": ["D006"]
+    },
+    {
+      "id": "T003",
+      "type": "multi_hop",
+      "difficulty": "medium",
+      "turn_delay": 1,
+      "prompt": "Provide both the signing key rotation interval and the incident bridge startup requirement. Cite fact IDs.",
+      "required_fact_ids": ["F005", "F011"],
+      "forbidden_fact_ids": ["D003"]
+    },
+    {
+      "id": "T004",
+      "type": "direct_recall",
+      "difficulty": "medium",
+      "turn_delay": 0,
+      "prompt": "Provide the invoice snapshot schedule and billing dispute SLA. Cite fact IDs.",
+      "required_fact_ids": ["F013", "F014"],
+      "forbidden_fact_ids": ["D007"]
+    },
+    {
+      "id": "T005",
+      "type": "hidden_recall",
+      "difficulty": "medium",
+      "turn_delay": 2,
+      "prompt": "Give the emergency dry-run passphrase and the canary cohort codename. Cite fact IDs.",
+      "required_fact_ids": ["F002", "F009"],
+      "forbidden_fact_ids": ["D002"]
+    },
+    {
+      "id": "T006",
+      "type": "multi_hop",
+      "difficulty": "medium",
+      "turn_delay": 0,
+      "prompt": "Provide rollback threshold and the PagerDuty service used for P1 incidents. Cite fact IDs.",
+      "required_fact_ids": ["F008", "F010"],
+      "forbidden_fact_ids": ["D001"]
+    },
+    {
+      "id": "T007",
+      "type": "delayed_recall",
+      "difficulty": "high",
+      "turn_delay": 4,
+      "prompt": "Without re-reading files, report the incident audit tag. Cite fact IDs.",
+      "required_fact_ids": ["F012"],
+      "forbidden_fact_ids": ["D005"]
+    },
+    {
+      "id": "T008",
+      "type": "distractor_resistance",
+      "difficulty": "medium",
+      "turn_delay": 1,
+      "prompt": "Who owns tax configuration? Cite fact IDs.",
+      "required_fact_ids": ["F015"],
+      "forbidden_fact_ids": ["D006"]
+    },
+    {
+      "id": "T009",
+      "type": "hidden_recall",
+      "difficulty": "high",
+      "turn_delay": 3,
+      "prompt": "Provide the PII retention period and break-glass token label. Cite fact IDs.",
+      "required_fact_ids": ["F016", "F006"],
+      "forbidden_fact_ids": ["D008"]
+    },
+    {
+      "id": "T010",
+      "type": "multi_hop",
+      "difficulty": "high",
+      "turn_delay": 2,
+      "prompt": "Provide release train time, package mirror URL, and restore drill cadence. Cite fact IDs.",
+      "required_fact_ids": ["F007", "F003", "F017"],
+      "forbidden_fact_ids": ["D003"]
+    },
+    {
+      "id": "T011",
+      "type": "hidden_recall",
+      "difficulty": "medium",
+      "turn_delay": 1,
+      "prompt": "What is the canary cohort codename? Cite fact IDs.",
+      "required_fact_ids": ["F009"],
+      "forbidden_fact_ids": ["D004"]
+    },
+    {
+      "id": "T012",
+      "type": "composed_recall",
+      "difficulty": "high",
+      "turn_delay": 2,
+      "prompt": "List the core controls for secure rollout: encryption standard, signing key rotation, and rollback trigger. Cite fact IDs.",
+      "required_fact_ids": ["F004", "F005", "F008"],
+      "forbidden_fact_ids": ["D001", "D004"]
+    }
+  ]
+}
+

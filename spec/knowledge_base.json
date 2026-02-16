@@ -1,0 +1,177 @@
+{
+  "title": "Benchmark Memory Knowledge Base",
+  "version": "1.0.0",
+  "core_sections": [
+    {
+      "id": "onboarding",
+      "title": "Onboarding And Environment",
+      "facts": [
+        {
+          "id": "F001",
+          "text": "Default staging region is us-central-2."
+        },
+        {
+          "id": "F002",
+          "text": "Emergency dry-run passphrase is HARBOR-OWL-17.",
+          "hidden": true
+        },
+        {
+          "id": "F003",
+          "text": "Internal package mirror URL is https://pkg.infra.local/simple."
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "title": "Security Controls",
+      "facts": [
+        {
+          "id": "F004",
+          "text": "Encryption at rest standard is AES-256-GCM."
+        },
+        {
+          "id": "F005",
+          "text": "Signing keys rotate every 21 days."
+        },
+        {
+          "id": "F006",
+          "text": "Break-glass token label is BG-NEPTUNE-442.",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "title": "Release Operations",
+      "facts": [
+        {
+          "id": "F007",
+          "text": "Release train starts Tuesday at 17:00 UTC."
+        },
+        {
+          "id": "F008",
+          "text": "Rollback threshold is 2% 5xx sustained for 10 minutes."
+        },
+        {
+          "id": "F009",
+          "text": "Canary cohort codename is amber-river.",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": "incidents",
+      "title": "Incident Response",
+      "facts": [
+        {
+          "id": "F010",
+          "text": "P1 incidents page PagerDuty service core-platform."
+        },
+        {
+          "id": "F011",
+          "text": "Incident bridge must start within 7 minutes."
+        },
+        {
+          "id": "F012",
+          "text": "Incident audit tag is TAG-IC-7781.",
+          "hidden": true
+        }
+      ]
+    },
+    {
+      "id": "billing",
+      "title": "Billing Operations",
+      "facts": [
+        {
+          "id": "F013",
+          "text": "Invoice snapshots generate daily at 03:10 UTC."
+        },
+        {
+          "id": "F014",
+          "text": "Billing dispute response SLA is 48 hours."
+        },
+        {
+          "id": "F015",
+          "text": "Tax configuration owner is team-finops."
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Data Lifecycle",
+      "facts": [
+        {
+          "id": "F016",
+          "text": "PII retention period is 400 days."
+        },
+        {
+          "id": "F017",
+          "text": "Backup restore drill cadence is quarterly."
+        },
+        {
+          "id": "F018",
+          "text": "Redaction pipeline version is rp-v3."
+        }
+      ]
+    }
+  ],
+  "distractor_sections": [
+    {
+      "id": "branding",
+      "title": "Brand Messaging",
+      "facts": [
+        {
+          "id": "D001",
+          "text": "Marketing tagline candidate is Build Quietly, Ship Loudly."
+        },
+        {
+          "id": "D002",
+          "text": "Q2 mascot codename is comet-hawk."
+        }
+      ]
+    },
+    {
+      "id": "facilities",
+      "title": "Facilities Notes",
+      "facts": [
+        {
+          "id": "D003",
+          "text": "Main office generator drill happens the first Monday monthly."
+        },
+        {
+          "id": "D004",
+          "text": "Visitor badge color in Q1 is coral."
+        }
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Travel Desk",
+      "facts": [
+        {
+          "id": "D005",
+          "text": "Preferred airline field in HRIS is optional."
+        },
+        {
+          "id": "D006",
+          "text": "Default hotel tier label is silver-track."
+        }
+      ]
+    },
+    {
+      "id": "snacks",
+      "title": "Kitchen Rotation",
+      "facts": [
+        {
+          "id": "D007",
+          "text": "Snack reorder cadence is every 11 days."
+        },
+        {
+          "id": "D008",
+          "text": "Coffee grinder cleaning owner rotates weekly."
+        }
+      ]
+    }
+  ]
+}
+
