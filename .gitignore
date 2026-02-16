@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+
+variants/
+results/
+runs/*
+!runs/.gitkeep
+
+logs/
+excalidraw.log
